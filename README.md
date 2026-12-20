@@ -209,6 +209,7 @@ Limitações conhecidas:
 - A imagem inteira, os resíduos e os fluxos ficam em memória; uma foto muito grande consome centenas de megabytes.
 - O `.huff` grava inteiros na ordem de bytes da máquina que o criou. Arquivos criados e lidos em processadores little-endian (Apple Silicon e x86) funcionam entre si; a portabilidade para outras arquiteturas não foi tratada.
 - Os resultados do benchmark vêm de uma única foto; para conclusões mais gerais, compare várias imagens de tipos diferentes.
+- A foto de teste kodim23 faz parte do *Kodak Lossless True Color Image Suite*.
 
 ## Contexto acadêmico
 
