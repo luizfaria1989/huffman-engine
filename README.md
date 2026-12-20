@@ -1,15 +1,11 @@
-# Greed_Compressor-Huffman
+# huff: compressor de imagens com Huffman
 
-**Número da Lista**: 58<br>
-**Conteúdo da Disciplina**: Algoritmos Ambiciosos<br>
-**Nome da aplicação**: huff, compressor de imagens sem perdas<br>
-**Status**: implementado em C++17, com programa de linha de comando e suíte de testes automáticos.
+Compressor de imagens **sem perdas** que combina preditores de pixel (como o Paeth) com a **codificação de Huffman**, um algoritmo ambicioso clássico.
 
-## Alunos
-
-| Matrícula | Aluno                                |
-|:----------|:-------------------------------------|
-| 231011696 | Luiz Guilherme Morais da Costa Faria |
+![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![ImageMagick (opcional)](https://img.shields.io/badge/ImageMagick_%28opcional%29-555555?style=for-the-badge)
+[![Apresentação](https://img.shields.io/badge/Apresenta%C3%A7%C3%A3o-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/pPMLLr24l_k)
 
 ## Sobre
 
@@ -174,11 +170,6 @@ Todas as oito combinações voltaram idênticas. Observações:
 
 ![Terminal ao utilizar o comando benchmark](docs/benchmark.png)
 
-## Apresentação
-
-
-[https://youtu.be/pPMLLr24l_k?si=0-ICpiRWPG1GNff-](https://youtu.be/pPMLLr24l_k?si=0-ICpiRWPG1GNff-)
-
 ### Diagramas
 
 ![Diagrama de classes](docs/Class_Huffman.png)
@@ -218,3 +209,14 @@ Limitações conhecidas:
 - A imagem inteira, os resíduos e os fluxos ficam em memória; uma foto muito grande consome centenas de megabytes.
 - O `.huff` grava inteiros na ordem de bytes da máquina que o criou. Arquivos criados e lidos em processadores little-endian (Apple Silicon e x86) funcionam entre si; a portabilidade para outras arquiteturas não foi tratada.
 - Os resultados do benchmark vêm de uma única foto; para conclusões mais gerais, compare várias imagens de tipos diferentes.
+
+## Contexto acadêmico
+
+Trabalho individual da disciplina **Projeto de Algoritmos** (FCTE/UnB, 2026.2), no conteúdo de **Algoritmos Ambiciosos** (lista 58). O desenvolvimento aconteceu no repositório [`projeto-de-algoritmos-2026/G58_Greedy_PA-26.2`](https://github.com/projeto-de-algoritmos-2026/G58_Greedy_PA-26.2), da organização da disciplina; este repositório guarda uma cópia com o histórico completo de commits.
+
+**Autor**: Luiz Guilherme Morais da Costa Faria<br>
+**Apresentação em vídeo**: [https://youtu.be/pPMLLr24l_k](https://youtu.be/pPMLLr24l_k)
+
+## Licença
+
+O código deste projeto está sob a [licença MIT](LICENSE). Os arquivos de terceiros incluídos no repositório seguem as próprias licenças, indicadas neste README.
