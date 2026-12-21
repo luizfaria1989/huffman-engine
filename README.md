@@ -2,10 +2,18 @@
 
 Compressor de imagens **sem perdas** que combina preditores de pixel (como o Paeth) com a **codificação de Huffman**, um algoritmo ambicioso clássico.
 
+[![Build](https://img.shields.io/github/actions/workflow/status/luizfaria1989/huffman-engine/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=build)](https://github.com/luizfaria1989/huffman-engine/actions/workflows/ci.yml)
 ![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![ImageMagick (opcional)](https://img.shields.io/badge/ImageMagick_%28opcional%29-555555?style=for-the-badge)
 [![Apresentação](https://img.shields.io/badge/Apresenta%C3%A7%C3%A3o-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/pPMLLr24l_k)
+
+## Destaques
+
+- **Sem perdas, byte a byte:** as oito combinações de preditor e extrator devolvem a imagem idêntica à original.
+- **Foto reduzida a 50,85% do tamanho** com o preditor Paeth: de 1,18 MB para 600 kB, comprimida em 36 ms.
+- **Código de prefixo ótimo** pelo algoritmo ambicioso de Huffman, em O(n log n), com a mesma árvore na compressão e na descompressão.
+- **45 testes automáticos, com 140 verificações**, rodados no CI em Linux e macOS e também com AddressSanitizer e UBSan.
 
 ## Sobre
 
